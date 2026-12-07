@@ -1171,12 +1171,7 @@
   "amazon_usage": {
    "day": "2026-12-07",
    "count": 12,
-   "recent": [
-    [
-     "2026-12-07T14:05+02:00",
-     1
-    ]
-   ]
+   "recent": []
   },
   "weekly_sent": "2026-12-04",
   "watch_next": 0,
