@@ -1148,11 +1148,11 @@
   "lowest": 2728.82
  },
  "_meta": {
-  "next": 54,
+  "next": 1,
   "queue": {},
   "week": {
    "start": "2026-12-04",
-   "found": 5,
+   "found": 6,
    "fakes": 1,
    "top": [
     {
@@ -1163,18 +1163,18 @@
      "url": "https://www.amazon.eg/dp/B0CZLKSHBY"
     },
     {
+     "asin": "B0CYTDSRQ1",
+     "title": "adidas womens LITE RACER 4.0 SHOES",
+     "eff": 1931.51,
+     "score": 59,
+     "url": "https://www.amazon.eg/dp/B0CYTDSRQ1"
+    },
+    {
      "asin": "B0FBKHFNVP",
      "title": "Hezire Hwatch Commando Smart Watch, Black",
      "eff": 999.0,
      "score": 55,
      "url": "https://www.amazon.eg/dp/B0FBKHFNVP"
-    },
-    {
-     "asin": "B0CYTDSRQ1",
-     "title": "adidas womens LITE RACER 4.0 SHOES",
-     "eff": 2146.12,
-     "score": 53,
-     "url": "https://www.amazon.eg/dp/B0CYTDSRQ1"
     },
     {
      "asin": "B0F2B7N2NM",
@@ -1192,37 +1192,37 @@
     }
    ]
   },
-  "last_full_run": "2026-12-08T19:05+02:00",
+  "last_full_run": "2026-12-08T20:05+02:00",
   "blocked_notice": "2026-12-08",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
    "day": "2026-12-08",
-   "count": 128,
+   "count": 150,
    "recent": [
     [
-     "2026-12-08T19:05+02:00",
+     "2026-12-08T20:05+02:00",
      3
     ],
     [
-     "2026-12-08T19:06+02:00",
+     "2026-12-08T20:06+02:00",
      7
     ],
     [
-     "2026-12-08T19:07+02:00",
-     6
+     "2026-12-08T20:07+02:00",
+     7
     ],
     [
-     "2026-12-08T19:08+02:00",
-     1
+     "2026-12-08T20:08+02:00",
+     5
     ]
    ]
   },
   "weekly_sent": "2026-12-04",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
-  "event_next": 20
+  "event_next": 4
  },
  "B0HLMQMJJ3": {
   "lowest": 11999.0
@@ -10356,8 +10356,8 @@
   "lowest_at": "2026-10-24"
  },
  "B0H2368KLH": {
-  "lowest": 620.0,
-  "lowest_at": "2026-10-24"
+  "lowest": 592.54,
+  "lowest_at": "2026-12-08"
  },
  "B08CKJSC7T": {
   "lowest": 239.95,
@@ -18234,8 +18234,8 @@
   "lowest_at": "2026-11-06"
  },
  "B0D87F2NFN": {
-  "lowest": 1850.0,
-  "lowest_at": "2026-11-06"
+  "lowest": 1545.54,
+  "lowest_at": "2026-12-08"
  },
  "B0D87DRG7K": {
   "lowest": 1672.0,
@@ -27486,10 +27486,10 @@
   "lowest_at": "2026-12-06"
  },
  "B0CYTDSRQ1": {
-  "lowest": 2146.12,
+  "lowest": 1931.51,
   "lowest_at": "2026-12-08",
-  "notified_price": 2146.12,
-  "notified_at": "2026-12-08T18:05+02:00"
+  "notified_price": 1931.51,
+  "notified_at": "2026-12-08T20:05+02:00"
  },
  "B0C3JFP3MK": {
   "lowest": 2799.0,
@@ -28039,6 +28039,30 @@
  },
  "B0CBZS93YW": {
   "lowest": 51.06,
+  "lowest_at": "2026-12-08"
+ },
+ "B075DDZF4R": {
+  "lowest": 525.0,
+  "lowest_at": "2026-12-08"
+ },
+ "B082XXGL8M": {
+  "lowest": 6138.0,
+  "lowest_at": "2026-12-08"
+ },
+ "B0DJT2DX88": {
+  "lowest": 4100.0,
+  "lowest_at": "2026-12-08"
+ },
+ "B0HBPPL4P3": {
+  "lowest": 689.0,
+  "lowest_at": "2026-12-08"
+ },
+ "B0D2LPLYN7": {
+  "lowest": 3366.23,
+  "lowest_at": "2026-12-08"
+ },
+ "B0HKZL83Z1": {
+  "lowest": 12569.0,
   "lowest_at": "2026-12-08"
  }
 }
