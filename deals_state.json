@@ -1152,46 +1152,10 @@
   "next": 3,
   "queue": {},
   "week": {
-   "start": "2026-12-04",
-   "found": 7,
-   "fakes": 2,
-   "top": [
-    {
-     "asin": "B0CZLKSHBY",
-     "title": "adidas Unisex Linear Backpack Backpack",
-     "eff": 893.46,
-     "score": 61,
-     "url": "https://www.amazon.eg/dp/B0CZLKSHBY"
-    },
-    {
-     "asin": "B0CYTDSRQ1",
-     "title": "adidas womens LITE RACER 4.0 SHOES",
-     "eff": 1931.51,
-     "score": 59,
-     "url": "https://www.amazon.eg/dp/B0CYTDSRQ1"
-    },
-    {
-     "asin": "B07T5BN3P2",
-     "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 6.76 fl.oz, 200ml",
-     "eff": 608.98,
-     "score": 56,
-     "url": "https://www.amazon.eg/dp/B07T5BN3P2"
-    },
-    {
-     "asin": "B0FBKHFNVP",
-     "title": "Hezire Hwatch Commando Smart Watch, Black",
-     "eff": 999.0,
-     "score": 55,
-     "url": "https://www.amazon.eg/dp/B0FBKHFNVP"
-    },
-    {
-     "asin": "B0F2B7N2NM",
-     "title": "Soundcore P41i by Anker, Adaptive Noise Cancelling In-Ear Headphones with Power Bank (Built-in USB-C Cable) 192h Playtime, Immersive Sound, Clear AI Calls with 6 Micros, IPX5, Bluetooth 5.3,Black",
-     "eff": 2122.22,
-     "score": 53,
-     "url": "https://www.amazon.eg/dp/B0F2B7N2NM"
-    }
-   ]
+   "start": "2026-12-11",
+   "found": 0,
+   "fakes": 0,
+   "top": []
   },
   "last_full_run": "2026-12-11T08:05+02:00",
   "blocked_notice": "2026-12-11",
@@ -1203,7 +1167,7 @@
    "count": 1,
    "recent": []
   },
-  "weekly_sent": "2026-12-04",
+  "weekly_sent": "2026-12-11",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
   "event_next": 5,
