@@ -1149,11 +1149,11 @@
   "lowest": 2728.82
  },
  "_meta": {
-  "next": 32,
+  "next": 42,
   "queue": {},
   "week": {
    "start": "2026-12-11",
-   "found": 4,
+   "found": 6,
    "fakes": 0,
    "top": [
     {
@@ -1178,45 +1178,56 @@
      "url": "https://www.amazon.eg/dp/B0BYF9847H"
     },
     {
-     "asin": "B0GWMMBWVL",
-     "title": "Vacation Sebio-Control Skin Essence Toner",
-     "eff": 170.0,
-     "score": 45,
-     "url": "https://www.amazon.eg/dp/B0GWMMBWVL"
+     "asin": "B06Y15D1LH",
+     "title": "SKIN1004 Madagascar Centella Asiatica Ampoule Facial Serum 3.38 fl.oz(100ml)",
+     "eff": 612.5,
+     "score": 50,
+     "url": "https://www.amazon.eg/dp/B06Y15D1LH"
+    },
+    {
+     "asin": "B0HBXLCNP2",
+     "title": "vacation wrinkless anti aging jelly cream",
+     "eff": 197.5,
+     "score": 47,
+     "url": "https://www.amazon.eg/dp/B0HBXLCNP2"
     }
    ]
   },
-  "last_full_run": "2026-12-13T23:05+02:00",
+  "last_full_run": "2026-12-14T08:05+02:00",
   "blocked_notice": "2026-12-13",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
-   "day": "2026-12-13",
-   "count": 85,
+   "day": "2026-12-14",
+   "count": 23,
    "recent": [
     [
-     "2026-12-13T23:05+02:00",
-     3
+     "2026-12-14T08:05+02:00",
+     2
     ],
     [
-     "2026-12-13T23:06+02:00",
-     6
-    ],
-    [
-     "2026-12-13T23:07+02:00",
+     "2026-12-14T08:06+02:00",
      7
     ],
     [
-     "2026-12-13T23:08+02:00",
+     "2026-12-14T08:07+02:00",
+     7
+    ],
+    [
+     "2026-12-14T08:08+02:00",
      6
+    ],
+    [
+     "2026-12-14T08:09+02:00",
+     1
     ]
    ]
   },
   "weekly_sent": "2026-12-11",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
-  "event_next": 19,
+  "event_next": 3,
   "night_pause": {
    "since": "2026-12-09T04:05+02:00",
    "until": "2026-12-16T04:05+02:00"
@@ -2366,8 +2377,8 @@
   "lowest": 539.1
  },
  "B0H9J5HMLL": {
-  "lowest": 318.0,
-  "lowest_at": "2026-12-09"
+  "lowest": 315.0,
+  "lowest_at": "2026-12-14"
  },
  "B0CL2LCLVS": {
   "lowest": 540.91
@@ -2414,8 +2425,8 @@
   "lowest": 499.0
  },
  "B0DSL76J2W": {
-  "lowest": 1584.0,
-  "lowest_at": "2026-12-13"
+  "lowest": 1499.0,
+  "lowest_at": "2026-12-14"
  },
  "B0DXD6V95Y": {
   "lowest": 1299.0
@@ -4564,8 +4575,8 @@
   "lowest_at": "2026-10-23"
  },
  "B000C1VTIY": {
-  "lowest": 2352.0,
-  "lowest_at": "2026-11-05"
+  "lowest": 2220.0,
+  "lowest_at": "2026-12-14"
  },
  "B001FWXHQG": {
   "lowest": 4233.6,
@@ -4889,8 +4900,8 @@
   "lowest_at": "2026-10-23"
  },
  "B0GXS6ZDGB": {
-  "lowest": 150.0,
-  "lowest_at": "2026-10-23"
+  "lowest": 136.0,
+  "lowest_at": "2026-12-14"
  },
  "B0151NW9EA": {
   "lowest": 248.48,
@@ -12570,10 +12581,10 @@
   "lowest_at": "2026-11-06"
  },
  "B06Y15D1LH": {
-  "lowest": 620.0,
-  "lowest_at": "2026-11-24",
-  "notified_price": 649.95,
-  "notified_at": "2026-11-14T15:05+02:00"
+  "lowest": 612.5,
+  "lowest_at": "2026-12-14",
+  "notified_price": 612.5,
+  "notified_at": "2026-12-14T08:05+02:00"
  },
  "B0G25YS9KT": {
   "lowest": 49.0,
@@ -23270,8 +23281,8 @@
   "lowest_at": "2026-11-10"
  },
  "B0F7RGY77T": {
-  "lowest": 177.0,
-  "lowest_at": "2026-11-10"
+  "lowest": 176.0,
+  "lowest_at": "2026-12-14"
  },
  "B0B1JRGGLF": {
   "lowest": 660.0,
@@ -25098,8 +25109,8 @@
   "lowest_at": "2026-11-23"
  },
  "B0FW7MJ1Y4": {
-  "lowest": 2736.0,
-  "lowest_at": "2026-11-19"
+  "lowest": 2608.0,
+  "lowest_at": "2026-12-14"
  },
  "B0HB5G9CKS": {
   "lowest": 552.5,
@@ -25756,8 +25767,8 @@
   "lowest_at": "2026-11-23"
  },
  "B0DL7T8M6B": {
-  "lowest": 2969.0,
-  "lowest_at": "2026-11-23"
+  "lowest": 2749.0,
+  "lowest_at": "2026-12-14"
  },
  "B0F335QDDN": {
   "lowest": 2498.0,
@@ -26704,8 +26715,8 @@
   "lowest_at": "2026-11-29"
  },
  "B0GRBXS25N": {
-  "lowest": 23199.0,
-  "lowest_at": "2026-11-29"
+  "lowest": 22990.0,
+  "lowest_at": "2026-12-14"
  },
  "B08Z6Z1WDC": {
   "lowest": 7588.0,
@@ -27490,8 +27501,8 @@
   "lowest_at": "2026-12-06"
  },
  "B0BYP4CP6B": {
-  "lowest": 6414.0,
-  "lowest_at": "2026-12-06"
+  "lowest": 6199.0,
+  "lowest_at": "2026-12-14"
  },
  "B0CYTDSRQ1": {
   "lowest": 1931.51,
@@ -27918,8 +27929,8 @@
   "lowest_at": "2026-12-08"
  },
  "B0FX5JKRNG": {
-  "lowest": 235.91,
-  "lowest_at": "2026-12-08"
+  "lowest": 199.76,
+  "lowest_at": "2026-12-14"
  },
  "B0FT3QL13J": {
   "lowest": 431.1,
@@ -28246,8 +28257,8 @@
   "lowest_at": "2026-12-10"
  },
  "B0DBG8DP6F": {
-  "lowest": 412.3,
-  "lowest_at": "2026-12-10"
+  "lowest": 333.96,
+  "lowest_at": "2026-12-14"
  },
  "B0DBG7B2G4": {
   "lowest": 424.42,
@@ -28650,5 +28661,127 @@
  "B0BHXY7WQZ": {
   "lowest": 1959.17,
   "lowest_at": "2026-12-13"
+ },
+ "B0F1T6XXYG": {
+  "lowest": 7499.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0F9YXHXRH": {
+  "lowest": 12999.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HBXB7GCD": {
+  "lowest": 2188.67,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HBXLCNP2": {
+  "lowest": 197.5,
+  "lowest_at": "2026-12-14",
+  "notified_price": 197.5,
+  "notified_at": "2026-12-14T08:05+02:00"
+ },
+ "B0HT6ZJXCR": {
+  "lowest": 174.99,
+  "lowest_at": "2026-12-14"
+ },
+ "B0DPJ3T84V": {
+  "lowest": 219.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GK8VP9ZM": {
+  "lowest": 197.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0DBG6BHXZ": {
+  "lowest": 383.26,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GK8H46G1": {
+  "lowest": 255.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0CWDB9DK3": {
+  "lowest": 700.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HPZDD7FN": {
+  "lowest": 395.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0BBDBMYR4": {
+  "lowest": 870.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0CD9WHQFV": {
+  "lowest": 369.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0CD9ZYCL6": {
+  "lowest": 369.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GVLHTTXM": {
+  "lowest": 1080.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HJDG2MJX": {
+  "lowest": 539.1,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GGD3NJXF": {
+  "lowest": 236.7,
+  "lowest_at": "2026-12-14"
+ },
+ "B0C6211VP1": {
+  "lowest": 315.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GGF7HQ5X": {
+  "lowest": 236.7,
+  "lowest_at": "2026-12-14"
+ },
+ "B0B4WF3V2P": {
+  "lowest": 305.1,
+  "lowest_at": "2026-12-14"
+ },
+ "B0FHKXBTMV": {
+  "lowest": 385.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0GKGK9GDT": {
+  "lowest": 539.1,
+  "lowest_at": "2026-12-14"
+ },
+ "B0FW29HT4F": {
+  "lowest": 2608.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0F1XBPSZG": {
+  "lowest": 2520.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0FNP1YBMT": {
+  "lowest": 360.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HMLWMX2N": {
+  "lowest": 359.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HR784NFG": {
+  "lowest": 420.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0HRL2FSK9": {
+  "lowest": 540.0,
+  "lowest_at": "2026-12-14"
+ },
+ "B0F2GCMLN3": {
+  "lowest": 2253.18,
+  "lowest_at": "2026-12-14"
+ },
+ "B0CKXTKQWQ": {
+  "lowest": 2735.0,
+  "lowest_at": "2026-12-14"
  }
 }
