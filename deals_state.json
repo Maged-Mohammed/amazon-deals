@@ -1150,7 +1150,7 @@
   "lowest": 2728.82
  },
  "_meta": {
-  "next": 36,
+  "next": 40,
   "queue": {},
   "week": {
    "start": "2026-12-11",
@@ -1194,37 +1194,37 @@
     }
    ]
   },
-  "last_full_run": "2026-12-16T10:05+02:00",
+  "last_full_run": "2026-12-16T11:05+02:00",
   "blocked_notice": "2026-12-15",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
    "day": "2026-12-16",
-   "count": 59,
+   "count": 77,
    "recent": [
     [
-     "2026-12-16T10:05+02:00",
-     3
+     "2026-12-16T11:05+02:00",
+     2
     ],
     [
-     "2026-12-16T10:06+02:00",
-     7
+     "2026-12-16T11:06+02:00",
+     6
     ],
     [
-     "2026-12-16T10:07+02:00",
-     7
+     "2026-12-16T11:07+02:00",
+     8
     ],
     [
-     "2026-12-16T10:08+02:00",
-     4
+     "2026-12-16T11:08+02:00",
+     2
     ]
    ]
   },
   "weekly_sent": "2026-12-11",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
-  "event_next": 21
+  "event_next": 8
  },
  "B0HLMQMJJ3": {
   "lowest": 11850.0,
@@ -28989,6 +28989,58 @@
  },
  "B01N39SZ87": {
   "lowest": 1999.99,
+  "lowest_at": "2026-12-16"
+ },
+ "B0FGWN6P5V": {
+  "lowest": 6999.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0FH56QC3C": {
+  "lowest": 2150.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0DVT6D6XT": {
+  "lowest": 312.52,
+  "lowest_at": "2026-12-16"
+ },
+ "B0GK86W9W2": {
+  "lowest": 239.47,
+  "lowest_at": "2026-12-16"
+ },
+ "B0DVT8PFYY": {
+  "lowest": 535.13,
+  "lowest_at": "2026-12-16"
+ },
+ "B0HCLGG5CM": {
+  "lowest": 575.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0CWDC4T68": {
+  "lowest": 700.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0HCLNBXDJ": {
+  "lowest": 575.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0BT9THRRJ": {
+  "lowest": 1097.87,
+  "lowest_at": "2026-12-16"
+ },
+ "B0G4SGWFL6": {
+  "lowest": 449.1,
+  "lowest_at": "2026-12-16"
+ },
+ "B0H6XYMH3Q": {
+  "lowest": 245.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0BGLCZD44": {
+  "lowest": 829.0,
+  "lowest_at": "2026-12-16"
+ },
+ "B0HSL7Z1HP": {
+  "lowest": 236.7,
   "lowest_at": "2026-12-16"
  }
 }
