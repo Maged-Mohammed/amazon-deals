@@ -1199,18 +1199,14 @@
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
-   "day": "2026-12-15",
-   "count": 78,
+   "day": "2026-12-16",
+   "count": 0,
    "recent": []
   },
   "weekly_sent": "2026-12-11",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
   "event_next": 14,
-  "night_pause": {
-   "since": "2026-12-09T04:05+02:00",
-   "until": "2026-12-16T04:05+02:00"
-  },
   "amazon_backoff": {
    "level": 2,
    "since": "2026-12-15T12:05+02:00",
