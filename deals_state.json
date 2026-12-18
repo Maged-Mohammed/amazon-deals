@@ -1154,46 +1154,10 @@
   "next": 38,
   "queue": {},
   "week": {
-   "start": "2026-12-11",
-   "found": 10,
+   "start": "2026-12-18",
+   "found": 0,
    "fakes": 0,
-   "top": [
-    {
-     "asin": "B07MWK31LN",
-     "title": "Black & Decker Steam Iron 1200 Wat,Blue - HST1200",
-     "eff": 1948.0,
-     "score": 62,
-     "url": "https://www.amazon.eg/dp/B07MWK31LN"
-    },
-    {
-     "asin": "B0F2B7N2NM",
-     "title": "Soundcore P41i by Anker, Adaptive Noise Cancelling In-Ear Headphones with Power Bank (Built-in USB-C Cable) 192h Playtime, Immersive Sound, Clear AI Calls with 6 Micros, IPX5, Bluetooth 5.3,Black",
-     "eff": 1975.0,
-     "score": 57,
-     "url": "https://www.amazon.eg/dp/B0F2B7N2NM"
-    },
-    {
-     "asin": "B08N5WP9NP",
-     "title": "Xiaomi REDMI Buds 8 Active, Bluetooth Earbuds Semi-in-ear, 14.2mm Titanium-Diaphragm Driver with Strong Bass, Up to 37h Battery Life, Dual-device Connection, 5 EQ Settings, Bluetooth 5.4, IP54, Black",
-     "eff": 844.6,
-     "score": 55,
-     "url": "https://www.amazon.eg/dp/B08N5WP9NP"
-    },
-    {
-     "asin": "B0BYF9847H",
-     "title": "sdaaf Ladies Ameerat Al Arab Prive Rose EDP Spray 3.4 oz Fragrance",
-     "eff": 810.78,
-     "score": 54,
-     "url": "https://www.amazon.eg/dp/B0BYF9847H"
-    },
-    {
-     "asin": "B000C1VTIY",
-     "title": "Calvin Klein CK BE Eau De Toilette, 200 ml",
-     "eff": 2035.0,
-     "score": 54,
-     "url": "https://www.amazon.eg/dp/B000C1VTIY"
-    }
-   ]
+   "top": []
   },
   "last_full_run": "2026-12-18T09:05+02:00",
   "blocked_notice": "2026-12-18",
@@ -1203,14 +1167,9 @@
   "amazon_usage": {
    "day": "2026-12-18",
    "count": 1,
-   "recent": [
-    [
-     "2026-12-18T09:05+02:00",
-     1
-    ]
-   ]
+   "recent": []
   },
-  "weekly_sent": "2026-12-11",
+  "weekly_sent": "2026-12-18",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
   "event_next": 8,
