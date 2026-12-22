@@ -1167,25 +1167,33 @@
     }
    ]
   },
-  "last_full_run": "2026-12-22T19:05+02:00",
+  "last_full_run": "2026-12-23T01:05+02:00",
   "blocked_notice": "2026-12-22",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
-   "day": "2026-12-22",
-   "count": 97,
-   "recent": []
+   "day": "2026-12-23",
+   "count": 10,
+   "recent": [
+    [
+     "2026-12-23T01:05+02:00",
+     1
+    ],
+    [
+     "2026-12-23T01:06+02:00",
+     7
+    ],
+    [
+     "2026-12-23T01:07+02:00",
+     2
+    ]
+   ]
   },
   "weekly_sent": "2026-12-18",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
-  "event_next": 20,
-  "amazon_backoff": {
-   "level": 1,
-   "since": "2026-12-22T19:05+02:00",
-   "until": "2026-12-23T01:05+02:00"
-  }
+  "event_next": 0
  },
  "B0HLMQMJJ3": {
   "lowest": 11850.0,
@@ -29796,5 +29804,17 @@
  "B0993Q2W1S": {
   "lowest": 3260.0,
   "lowest_at": "2026-12-22"
+ },
+ "B0F6NZWPTC": {
+  "lowest": 6621.39,
+  "lowest_at": "2026-12-23"
+ },
+ "B0FRM1JYGL": {
+  "lowest": 2300.0,
+  "lowest_at": "2026-12-23"
+ },
+ "B0CQ57Y6HP": {
+  "lowest": 1312.0,
+  "lowest_at": "2026-12-23"
  }
 }
