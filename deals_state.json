@@ -1155,32 +1155,10 @@
   "next": 34,
   "queue": {},
   "week": {
-   "start": "2026-12-18",
-   "found": 3,
+   "start": "2026-12-25",
+   "found": 0,
    "fakes": 0,
-   "top": [
-    {
-     "asin": "B0GK228JJR",
-     "title": "LC WAIKIKI S5HP51Z8-HSA-1 Classic Collared Neck Loose Dresses - Women",
-     "eff": 549.0,
-     "score": 55,
-     "url": "https://www.amazon.eg/dp/B0GK228JJR"
-    },
-    {
-     "asin": "B0HNJTGZH2",
-     "title": "Ravox SPACE S03 Men Sneaker",
-     "eff": 399.0,
-     "score": 53,
-     "url": "https://www.amazon.eg/dp/B0HNJTGZH2"
-    },
-    {
-     "asin": "B0GHRV41HB",
-     "title": "Premium High-Quality Remote Compatible with Samsung Smart TVs – Smart Control with Strong Signal, No Setup Required, Durable Buttons & Quick Access (Netflix & Prime Video) for LCD LED UHD QLED 4K TVs",
-     "eff": 450.0,
-     "score": 52,
-     "url": "https://www.amazon.eg/dp/B0GHRV41HB"
-    }
-   ]
+   "top": []
   },
   "last_full_run": "2026-12-24T22:05+02:00",
   "blocked_notice": "2026-12-24",
@@ -1192,7 +1170,7 @@
    "count": 0,
    "recent": []
   },
-  "weekly_sent": "2026-12-18",
+  "weekly_sent": "2026-12-25",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
   "event_next": 11,
