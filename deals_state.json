@@ -53,8 +53,8 @@
   "lowest_at": "2026-11-28"
  },
  "B0GH14BQB6": {
-  "lowest": 720.0,
-  "lowest_at": "2026-11-28"
+  "lowest": 685.0,
+  "lowest_at": "2026-12-30"
  },
  "B0HBX2XZR6": {
   "lowest": 2809.0,
@@ -1154,7 +1154,7 @@
   "lowest": 2728.82
  },
  "_meta": {
-  "next": 56,
+  "next": 13,
   "queue": {},
   "week": {
    "start": "2026-12-25",
@@ -1191,41 +1191,37 @@
     }
    ]
   },
-  "last_full_run": "2026-12-30T22:05+02:00",
+  "last_full_run": "2026-12-30T23:05+02:00",
   "blocked_notice": "2026-12-30",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
    "day": "2026-12-30",
-   "count": 61,
+   "count": 82,
    "recent": [
     [
-     "2026-12-30T21:08+02:00",
-     7
-    ],
-    [
-     "2026-12-30T21:09+02:00",
-     1
-    ],
-    [
-     "2026-12-30T22:05+02:00",
+     "2026-12-30T23:05+02:00",
      2
     ],
     [
-     "2026-12-30T22:06+02:00",
+     "2026-12-30T23:06+02:00",
      6
     ],
     [
-     "2026-12-30T22:07+02:00",
+     "2026-12-30T23:07+02:00",
      7
+    ],
+    [
+     "2026-12-30T23:08+02:00",
+     6
     ]
    ]
   },
   "weekly_sent": "2026-12-25",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
-  "event_next": 8,
+  "event_next": 18,
   "night_pause": {
    "since": "2026-12-24T04:05+02:00",
    "until": "2026-12-31T04:05+02:00"
@@ -4673,8 +4669,8 @@
   "lowest_at": "2026-10-23"
  },
  "B0FX418XT8": {
-  "lowest": 613.0,
-  "lowest_at": "2026-11-23",
+  "lowest": 605.0,
+  "lowest_at": "2026-12-30",
   "notified_price": 623.0,
   "notified_at": "2026-11-20T08:05+02:00"
  },
@@ -7526,12 +7522,12 @@
   "lowest_at": "2026-10-23"
  },
  "B00T41Y1NS": {
-  "lowest": 379.0,
-  "lowest_at": "2026-12-23"
+  "lowest": 349.0,
+  "lowest_at": "2026-12-30"
  },
  "B07ZQFFYBM": {
-  "lowest": 380.0,
-  "lowest_at": "2026-11-01"
+  "lowest": 349.0,
+  "lowest_at": "2026-12-30"
  },
  "B0993TXT5N": {
   "lowest": 406.99,
@@ -7614,8 +7610,8 @@
   "lowest_at": "2026-11-09"
  },
  "B09BNH71P5": {
-  "lowest": 202.5,
-  "lowest_at": "2026-12-15"
+  "lowest": 199.0,
+  "lowest_at": "2026-12-30"
  },
  "B0B5XHWN44": {
   "lowest": 250.0,
@@ -11051,8 +11047,8 @@
   "lowest_at": "2026-10-25"
  },
  "B0H4D1GJRZ": {
-  "lowest": 26313.57,
-  "lowest_at": "2026-10-25"
+  "lowest": 24800.0,
+  "lowest_at": "2026-12-30"
  },
  "B0FLDK16XX": {
   "lowest": 20499.0,
@@ -11755,8 +11751,8 @@
   "lowest_at": "2026-12-19"
  },
  "B0DPVGLXF4": {
-  "lowest": 671.25,
-  "lowest_at": "2026-11-23"
+  "lowest": 537.0,
+  "lowest_at": "2026-12-30"
  },
  "B0H3HQ3B3Q": {
   "lowest": 199.0,
@@ -12279,8 +12275,8 @@
   "lowest_at": "2026-11-06"
  },
  "B0B77XM5VQ": {
-  "lowest": 3903.94,
-  "lowest_at": "2026-12-21"
+  "lowest": 3894.11,
+  "lowest_at": "2026-12-30"
  },
  "B0F6NM2HJC": {
   "lowest": 262.43,
@@ -13673,8 +13669,8 @@
   "lowest_at": "2026-11-06"
  },
  "B0FPBMM339": {
-  "lowest": 329.56,
-  "lowest_at": "2026-12-01"
+  "lowest": 315.0,
+  "lowest_at": "2026-12-30"
  },
  "B000BTIHBO": {
   "lowest": 408.27,
@@ -18269,8 +18265,8 @@
   "lowest_at": "2026-11-08"
  },
  "B0BRY8DLNL": {
-  "lowest": 254.99,
-  "lowest_at": "2026-11-06"
+  "lowest": 233.63,
+  "lowest_at": "2026-12-30"
  },
  "B0D87DF3VX": {
   "lowest": 1850.0,
@@ -28399,8 +28395,8 @@
   "lowest_at": "2026-12-13"
  },
  "B0FBWG7S2Y": {
-  "lowest": 1899.0,
-  "lowest_at": "2026-12-21"
+  "lowest": 1850.0,
+  "lowest_at": "2026-12-30"
  },
  "B0GJLWF7L2": {
   "lowest": 880.0,
@@ -30602,6 +30598,34 @@
  },
  "B0F8NSFX29": {
   "lowest": 1699.0,
+  "lowest_at": "2026-12-30"
+ },
+ "B0HR7Y7369": {
+  "lowest": 186.01,
+  "lowest_at": "2026-12-30"
+ },
+ "B0GP9JC1TT": {
+  "lowest": 16990.0,
+  "lowest_at": "2026-12-30"
+ },
+ "B0HPFVNPMV": {
+  "lowest": 33666.0,
+  "lowest_at": "2026-12-30"
+ },
+ "B000QSRO1Y": {
+  "lowest": 5701.75,
+  "lowest_at": "2026-12-30"
+ },
+ "B0F6NM94DR": {
+  "lowest": 2380.07,
+  "lowest_at": "2026-12-30"
+ },
+ "B0CHRR662L": {
+  "lowest": 519.0,
+  "lowest_at": "2026-12-30"
+ },
+ "B0HHN6JMLF": {
+  "lowest": 133.2,
   "lowest_at": "2026-12-30"
  }
 }
