@@ -1168,15 +1168,20 @@
     }
    ]
   },
-  "last_full_run": "2026-12-29T23:05+02:00",
-  "blocked_notice": "2026-12-28",
+  "last_full_run": "2026-12-30T08:05+02:00",
+  "blocked_notice": "2026-12-30",
   "creators_ready": false,
   "reports": {},
   "pre_event_alert": "2026-11-10",
   "amazon_usage": {
    "day": "2026-12-30",
-   "count": 0,
-   "recent": []
+   "count": 1,
+   "recent": [
+    [
+     "2026-12-30T08:05+02:00",
+     1
+    ]
+   ]
   },
   "weekly_sent": "2026-12-25",
   "watch_next": 0,
@@ -1185,6 +1190,11 @@
   "night_pause": {
    "since": "2026-12-24T04:05+02:00",
    "until": "2026-12-31T04:05+02:00"
+  },
+  "amazon_backoff": {
+   "level": 1,
+   "since": "2026-12-30T08:05+02:00",
+   "until": "2026-12-30T14:05+02:00"
   }
  },
  "B0HLMQMJJ3": {
