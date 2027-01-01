@@ -1157,46 +1157,10 @@
   "next": 30,
   "queue": {},
   "week": {
-   "start": "2026-12-25",
-   "found": 5,
+   "start": "2027-01-01",
+   "found": 0,
    "fakes": 0,
-   "top": [
-    {
-     "asin": "B0G881G355",
-     "title": "Oraimo OCW-5183EC 18W Dual Port Wall Charger Kit Type-C Cable - Black",
-     "eff": 222.0,
-     "score": 64,
-     "url": "https://www.amazon.eg/dp/B0G881G355"
-    },
-    {
-     "asin": "B0FCK5JGJ6",
-     "title": "adidas mens LITE RACER 4.0 SHOES",
-     "eff": 2224.79,
-     "score": 57,
-     "url": "https://www.amazon.eg/dp/B0FCK5JGJ6"
-    },
-    {
-     "asin": "B0D32183VC",
-     "title": "adidas womens BREAKNET SLEEK Tennis shoes",
-     "eff": 1851.35,
-     "score": 49,
-     "url": "https://www.amazon.eg/dp/B0D32183VC"
-    },
-    {
-     "asin": "B07MWK31LN",
-     "title": "Black & Decker Steam Iron 1200 Wat,Blue - HST1200",
-     "eff": 1800.0,
-     "score": 49,
-     "url": "https://www.amazon.eg/dp/B07MWK31LN"
-    },
-    {
-     "asin": "B0HNK3732G",
-     "title": "Ravox SPACE S03 Men Sneaker",
-     "eff": 399.0,
-     "score": 45,
-     "url": "https://www.amazon.eg/dp/B0HNK3732G"
-    }
-   ]
+   "top": []
   },
   "last_full_run": "2027-01-01T09:05+02:00",
   "blocked_notice": "2027-01-01",
@@ -1206,26 +1170,9 @@
   "amazon_usage": {
    "day": "2027-01-01",
    "count": 33,
-   "recent": [
-    [
-     "2027-01-01T08:06+02:00",
-     7
-    ],
-    [
-     "2027-01-01T08:07+02:00",
-     8
-    ],
-    [
-     "2027-01-01T08:08+02:00",
-     7
-    ],
-    [
-     "2027-01-01T09:05+02:00",
-     1
-    ]
-   ]
+   "recent": []
   },
-  "weekly_sent": "2026-12-25",
+  "weekly_sent": "2027-01-01",
   "watch_next": 0,
   "wf_reminded": "2026-11-05",
   "event_next": 1,
